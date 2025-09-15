@@ -2,13 +2,13 @@ using UnityEngine;
 
 public class ShipAttack : MonoBehaviour
 {
-    public GameObject cannonballPrefab;
-    public Transform firePoint;  // The point from where the cannonball will be fired
-    public float fireForce = 1000f;
+    public GameObject cannonballPrefab;  // What to shoot
+    public float fireForce = 500f;       // How fast it moves
 
     void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Space))  // Press Space to fire
+        // Press SPACE to attack
+        if (Input.GetKeyDown(KeyCode.Space))
         {
             FireCannon();
         }
@@ -16,10 +16,14 @@ public class ShipAttack : MonoBehaviour
 
     void FireCannon()
     {
-        Debug.Log("Firing cannonball!");  // Add this line
-        GameObject cannonball = Instantiate(cannonballPrefab, firePoint.position, firePoint.rotation);
-        Rigidbody rb = cannonball.GetComponent<Rigidbody>();
-        rb.AddForce(firePoint.forward * fireForce);
-    }
+        // Make a new cannonball at ship's position
+        GameObject cannonball = Instantiate(cannonballPrefab, transform.position, transform.rotation);
 
+        // Make it move forward
+        Rigidbody rb = cannonball.GetComponent<Rigidbody>();
+        if (rb != null)
+        {
+            rb.AddForce(transform.forward * fireForce);
+        }
+    }
 }

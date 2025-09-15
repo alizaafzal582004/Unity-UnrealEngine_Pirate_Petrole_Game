@@ -6,6 +6,14 @@ TagManager:
   tags:
   - enemyShip
   - Cannonball
+  - 'Target '
+  - PETROL
+  - ISLAND
+  - Island
+  - COLIDE
+  - WalkZone
+  - Ship
+  - WalkTrigger
   layers:
   - Default
   - TransparentFX

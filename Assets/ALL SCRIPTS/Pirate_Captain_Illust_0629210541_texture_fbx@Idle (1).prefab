@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8675380017876031742
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 5.6365004
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 5.6365004
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 5.6365004
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.5499916
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4.811468
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 27.3
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.92704934
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.37493932
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 44.041
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -2207278367603736832, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8c28cb08c6096264194fa9732ef0dd46, type: 2}
+    - target: {fileID: 919132149155446097, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      propertyPath: m_Name
+      value: Pirate_Captain_Illust_0629210541_texture_fbx@Idle (1)
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4456383189645340279}
+  m_SourcePrefab: {fileID: 100100000, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+--- !u!1 &8404928533822498223 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+  m_PrefabInstance: {fileID: 8675380017876031742}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &4456383189645340279
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8404928533822498223}
+  m_Enabled: 1
+  m_Avatar: {fileID: 9000000, guid: a1c65d009ed75da45bc54545530f6742, type: 3}
+  m_Controller: {fileID: 9100000, guid: 7511d4d571784f643877362060a5f792, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
