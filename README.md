@@ -1,72 +1,67 @@
-🏴‍☠️ Unity–Unreal Engine Pirate Petroleum Game
-<img width="1917" height="827" alt="image" src="https://github.com/user-attachments/assets/428068eb-fce3-4cca-8ee7-602722a0f705" />
-<img width="1698" height="747" alt="image" src="https://github.com/user-attachments/assets/8ce8457d-5865-4187-9522-a58d873a8858" />
-<img width="1717" height="748" alt="image" src="https://github.com/user-attachments/assets/6c9f0f3b-03cd-4bcd-ab00-a283a2248b0c" />
-<img width="1712" height="735" alt="image" src="https://github.com/user-attachments/assets/e5aabd96-ddf2-4a96-9504-095aa96e4b3d" />
+# 🏴‍☠️ Pirate Patrol Game
 
+> A beginner-friendly Unity game project to explore the basics of 3D game development.
 
+---
 
- alt="Pirate Petroleum Game Demo">
-🎮 About the Game
+![Pirate's Patrol Game Demo](https://github.com/user-attachments/assets/bbad92b9-a945-4f5f-83b0-90e764e18474)
+![Pirate's Patrol Game Demo](https://github.com/user-attachments/assets/737365af-c242-427f-a8b2-c6a8381e6fd0)
+![Pirate's Patrol Game Demo](https://github.com/user-attachments/assets/fa2bed9e-fbc3-4d82-8cdf-6648cb2ebabe)
+![Pirate's Patrol Game Demo](https://github.com/user-attachments/assets/8e5b5b45-36f8-4896-bacb-bbd08db18526)
 
-Pirate Petroleum Game is a fun and interactive 3D adventure built in Unity, blending elements of exploration, strategy, and resource management. The player takes on the role of a pirate exploring islands, collecting resources, and navigating challenges while protecting valuable petroleum reserves.
+---
 
-This project highlights skills in:
+## 🎮 About the Game
 
-✅ Unity Game Development
+**Pirate Patrol Game** is a **basic 3D Unity project** designed to help beginners learn the core concepts of game development. In this simple game, you play as a pirate exploring small islands, collecting items, and patrolling areas. It focuses on fundamental mechanics such as movement, interaction, environment setup, and basic scripting in C#.
 
-✅ 3D Environment Design
+This is a great starting point for anyone new to Unity and C# programming.
 
-✅ Scripting with C#
+---
 
-✅ Game Physics & Animation
+## 🧠 What You'll Learn
 
-✅ Project Organization & Version Control (GitHub)
+- 🌐 Setting up a Unity 3D environment  
+- 🧭 Basic player movement and controls  
+- 🧱 Using Unity assets and prefabs  
+- 🧑‍💻 Writing simple C# scripts  
+- 🎮 Adding gameplay elements like item collection  
+- 🛠 Working with Unity Editor and Scene setup  
+- 🔄 Using GitHub for version control
 
-📽 Gameplay Demo
+---
 
-Check out the gameplay video:
+## 📽 Gameplay Demo
 
-🚀 Features
+🎥 [Watch Gameplay Video](https://drive.google.com/file/d/1LXTt0NQATKj_ZKirjd28qD3zsgS3XmoT/view?usp=drive_link)
 
-🏝️ Open-world island exploration
+---
 
-⚓ Pirate-themed environment & assets
+## 🚀 Features (Basic)
 
-🛢️ Petroleum resource collection and management
+- ⚓ Simple pirate-themed environment  
+- 🛢️ Basic resource pickup (e.g., petroleum)  
+- 🏝️ Island exploration and player patrol routes  
+- 🎶 Background music and simple sound effects  
+- 🔄 Beginner-friendly C# scripts for player movement  
 
-⚔️ Adventure mechanics and challenges
+---
 
-🎶 Immersive sound effects & background music
+## 🛠️ Tech Stack
 
-🛠️ Tech Stack
+| Tool/Technology | Description          |
+|------------------|----------------------|
+| **Game Engine**  | Unity (3D)           |
+| **Language**     | C#                   |
+| **Version Control** | Git + GitHub     |
+| **Platform**     | Windows              |
 
-Game Engine: Unity
+---
 
-Language: C#
+## 📂 How to Run the Project
 
-Version Control: Git + GitHub
+To try the game or explore the code:
 
-Platform: Windows
-
-📂 Project Setup
-
-Clone the repository:
-
-git clone https://github.com/alizaafzal582004/Unity-UnrealEngine_Pirate_Petrole_Game.git
-
-
-Open the project in Unity Hub.
-
-Run the game from the Unity Editor or build for your preferred platform.
-
-🌟 Future Improvements
-
-Multiplayer pirate battles ⚔️
-
-Expanded island maps 🗺️
-
-AI-based enemies 🤖
-
-In-game economy & trading system 💰
-
+1. **Clone the Repository**
+   ```bash
+   git clone https://github.com/RanaAns07/Pirate_Island.git
